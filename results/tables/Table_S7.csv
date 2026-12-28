@@ -1,0 +1,16 @@
+Crop,Operation,"Date, fixed","phu_base0, fixed","Yield kg ha-1, fixed","Date, tables","phu_base0, tables","Yield kg ha-1, tables"
+Maize,Manure + chisel ploughing,26 Mar 2012,0.063,,29 Mar 2012,0.072,
+,46 kg N + 21 kg P + sowing,30 Apr 2012,0.156,,23 Apr 2012,0.121,
+,Harvest,17 Oct 2012,0.960,"6,255",12 Oct 2012,0.945,"6,194"
+Winter wheat,Ploughing + 25 kg N + 25 kg P + sowing,27 Oct 2012,0.986,,12 Oct 2012,0.945,
+,65 kg N,23 Mar 2013,0.022,,14 Apr 2013,0.035,
+,45 kg N,29 May 2013,0.212,,31 May 2013,0.222,
+,Harvest,8 Aug 2013,0.601,"5,856",14 Aug 2013,0.631,"6,173"
+Sugar beet,Shallow tillage,9 Aug 2013,0.607,,21 Aug 2013,0.669,
+,Manure + ploughing,9 Oct 2013,0.846,,10 Nov 2013,0.939,
+,20 kg N + 25 kg P,16 Apr 2014,0.143,,26 Mar 2014,0.091,
+,Sowing,26 Apr 2014,0.186,,5 Apr 2014,0.115,
+,50 kg N,21 May 2014,0.277,,21 May 2014,0.277,
+,40 kg N,7 Jun 2014,0.359,,6 Jun 2014,0.354,
+,Harvest,16 Sep 2014,0.917,"9,170",18 Sep 2014,0.926,"9,148"
+Winter rapeseed,Ploughing + 30 kg N + 40 kg P + sowing,17 Sep 2014,0.921,,18 Sep 2014,0.926,

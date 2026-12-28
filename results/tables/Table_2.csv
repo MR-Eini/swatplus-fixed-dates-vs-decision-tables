@@ -1,0 +1,5 @@
+Scenario,Nitrogen top-dressing,"Sowing, harvest, cuts, tillage, manure and fertiliser at sowing"
+Fixed dates,fixed,fixed
+Decision tables (all),decision table,decision table
+Top-dressing only,decision table,fixed
+Crop calendar only,fixed,decision table

@@ -1,0 +1,17 @@
+{
+  "title": "Today's farming calendar, tomorrow's climate: Rethinking nitrate load projections in agricultural catchments - data, model and code",
+  "upload_type": "dataset",
+  "description": "<p>SWAT+ model of the Upper Zgłowiączka catchment (central Poland, 150 km²), six parameter sets, 18 regional climate series, decision tables, scripts and results for a comparison of fixed calendar dates and decision tables for field operations. With the stored results the tables and figures of the paper can be drawn in a few minutes; the whole study can be repeated from the model inputs.</p>",
+  "creators": [
+    {"name": "Eini, Mohammad Reza", "affiliation": "Warsaw University of Life Sciences - SGGW"},
+    {"name": "Piniewski, Mikołaj", "affiliation": "Warsaw University of Life Sciences - SGGW"}
+  ],
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "keywords": ["SWAT+", "decision tables", "field operations", "crop rotation", "nitrate", "climate change", "Poland"],
+  "related_identifiers": [
+    {"identifier": "10.5281/zenodo.6202062", "relation": "isDerivedFrom", "resource_type": "dataset"},
+    {"identifier": "10.5281/zenodo.11233622", "relation": "references"},
+    {"identifier": "10.1016/j.jenvman.2026.130877", "relation": "references"}
+  ]
+}

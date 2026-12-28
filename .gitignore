@@ -1,0 +1,5 @@
+runs/
+model/management.sch
+__pycache__/
+*.pyc
+.ruff_cache/

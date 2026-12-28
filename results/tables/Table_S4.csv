@@ -1,0 +1,39 @@
+Condition or action,Limit or item,1A,1B,2A,2B,2D,3A,3C,3D,4A,4C,4D,5A,5B,5D,6A,6D,Meaning
+year_rot,5,=,=,=,=,=,=,=,=,=,=,=,=,=,=,-,-,crop year
+phu_base0,0.065,>,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,window opens: seedbed NP
+phu_base0,0.085,<,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,window closes: seedbed NP
+precip_cur,1,<,-,<,-,-,<,<,-,<,<,-,<,-,-,<,-,dry day (mm)
+soil_water,fc,<,-,<,-,-,<,<,-,<,<,-,<,-,-,<,-,soil below field capacity
+jday,59,>,>,>,>,-,-,-,-,-,-,-,-,-,-,-,-,not before: seedbed NP
+phu_base0,0.085,-,>,>,-,-,-,-,-,-,-,-,-,-,-,-,-,window has passed: seedbed NP
+phu_base0,0.105,-,-,<,-,-,-,-,-,-,-,-,-,-,-,-,-,window closes: sow
+phu_base0,0.105,-,-,-,>,-,-,-,-,-,-,-,-,-,-,-,-,window has passed: sow
+jday,124,-,-,-,-,>,-,-,-,-,-,-,-,-,-,-,-,latest date: sow
+phu_base0,0.2,-,-,-,-,-,>,-,-,-,-,-,-,-,-,-,-,window opens: N2 tillering
+soil_temp2,2,-,-,-,-,-,>,>,-,>,>,-,-,-,-,-,-,"no snow, no frost (deg C)"
+plant_name_gro,barl,-,-,-,-,-,=,=,-,=,=,-,=,-,-,-,-,crop growing
+jday,129,-,-,-,-,-,>,-,-,-,-,-,-,-,-,-,-,not before: N2 tillering
+jday,138,-,-,-,-,-,-,>,-,-,-,-,-,-,-,-,-,heat units no longer count: N2 tillering
+jday,154,-,-,-,-,-,-,-,>,-,-,-,-,-,-,-,-,latest date: N2 tillering
+phu_base0,0.255,-,-,-,-,-,-,-,-,>,-,-,-,-,-,-,-,window opens: N3 booting
+jday,144,-,-,-,-,-,-,-,-,>,-,-,-,-,-,-,-,not before: N3 booting
+jday,148,-,-,-,-,-,-,-,-,-,>,-,-,-,-,-,-,heat units no longer count: N3 booting
+jday,169,-,-,-,-,-,-,-,-,-,-,>,-,-,-,-,-,latest date: N3 booting
+phu_base0,0.55,-,-,-,-,-,-,-,-,-,-,-,>,-,-,-,-,window opens: harvest
+phu_base0,0.585,-,-,-,-,-,-,-,-,-,-,-,<,-,-,-,-,window closes: harvest
+phu_base0,0.585,-,-,-,-,-,-,-,-,-,-,-,-,>,-,-,-,window has passed: harvest
+jday,242,-,-,-,-,-,-,-,-,-,-,-,-,-,>,-,-,latest date: harvest
+year_rot,4,-,-,-,-,-,-,-,-,-,-,-,-,-,-,=,=,autumn before the crop year
+phu_base0,0.85,-,-,-,-,-,-,-,-,-,-,-,-,-,-,>,-,window opens: autumn plough
+jday,287,-,-,-,-,-,-,-,-,-,-,-,-,-,-,>,-,not before: autumn plough
+soil_temp2,8.5,-,-,-,-,-,-,-,-,-,-,-,-,-,-,<,-,soil has cooled (deg C)
+days_harv,0,-,-,-,-,-,-,-,-,-,-,-,-,-,-,>,>,crop of this year harvested
+days_harv,180,-,-,-,-,-,-,-,-,-,-,-,-,-,-,<,<,crop of this year harvested
+jday,333,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,>,latest date: autumn plough
+fertilize,"elem_n, 15",y,y,n,n,n,n,n,n,n,n,n,n,n,n,n,n,
+fertilize,"elem_p, 17",y,y,n,n,n,n,n,n,n,n,n,n,n,n,n,n,
+plant,barl,n,n,y,y,y,n,n,n,n,n,n,n,n,n,n,n,
+fertilize,"elem_n, 60",n,n,n,n,n,y,y,y,n,n,n,n,n,n,n,n,
+fertilize,"elem_n, 20",n,n,n,n,n,n,n,n,y,y,y,n,n,n,n,n,
+harvest_kill,barl,n,n,n,n,n,n,n,n,n,n,n,y,y,y,n,n,
+till,fallplow,n,n,n,n,n,n,n,n,n,n,n,n,n,n,y,y,

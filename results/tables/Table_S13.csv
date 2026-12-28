@@ -1,0 +1,8 @@
+Global model,Run,Regional model,"Temperature degC, RCP2.6, 2039-2065","Temperature degC, RCP2.6, 2072-2098","Temperature degC, RCP4.5, 2039-2065","Temperature degC, RCP4.5, 2072-2098","Temperature degC, RCP8.5, 2039-2065","Temperature degC, RCP8.5, 2072-2098","Precipitation %, RCP2.6, 2039-2065","Precipitation %, RCP2.6, 2072-2098","Precipitation %, RCP4.5, 2039-2065","Precipitation %, RCP4.5, 2072-2098","Precipitation %, RCP8.5, 2039-2065","Precipitation %, RCP8.5, 2072-2098"
+EC-EARTH,r12i1p1,CCLM4-8-17,+0.8,+0.5,+1.1,+1.5,+1.3,+3.0,+4,+6,+3,+12,+13,+19
+EC-EARTH,r3i1p1,HIRHAM5,+0.9,+1.1,+1.3,+1.7,+2.1,+3.7,0,+4,+6,0,+3,+10
+HadGEM2-ES,r1i1p1,HIRHAM5,+1.1,+1.1,+1.8,+2.2,+2.0,+4.1,+5,+2,+8,+17,+9,+17
+HadGEM2-ES,r1i1p1,RACMO22E,+1.0,+1.1,+1.8,+2.1,+2.2,+4.1,+12,+10,+8,+22,+15,+26
+HadGEM2-ES,r1i1p1,RCA4,+0.9,+1.0,+1.4,+1.9,+1.9,+3.7,+1,+3,+6,+21,+5,+20
+MPI-ESM-LR,r2i1p1,REMO2009,+0.4,+0.3,+1.4,+1.3,+2.0,+3.1,-7,-5,+5,+11,+4,+12
+Mean,,,+0.8,+0.9,+1.5,+1.8,+1.9,+3.6,+2,+3,+6,+14,+8,+18

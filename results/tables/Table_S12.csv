@@ -1,0 +1,36 @@
+Variable,Unit,Fixed dates,Change,"Change, %",p,Adjusted p
+Water
+Evapotranspiration,mm yr-1,461.2,-0.2,0.0,0.93,1.00
+Transpiration,mm yr-1,262.0,-0.8,-0.3,0.38,0.73
+Soil evaporation,mm yr-1,182.6,+0.9,+0.5,0.22,0.58
+Evaporation from the canopy,mm yr-1,16.6,-0.3,-1.7,0.06,0.35
+Surface runoff,mm yr-1,49.1,+0.1,+0.2,0.03,0.21
+Lateral flow,mm yr-1,0.87,0.00,+0.3,0.68,1.00
+Tile flow,mm yr-1,31.7,0.0,0.0,0.68,1.00
+Percolation,mm yr-1,8.78,0.00,0.0,0.75,1.00
+Soil water in the profile,mm,109.1,+0.4,+0.4,0.08,0.41
+Soil water in the upper 30 cm,mm,30.3,+0.1,+0.3,0.10,0.44
+Nitrogen
+Nitrate in surface runoff,kg N ha-1 yr-1,1.85,-1.02,-55.5,0.46,0.84
+Nitrate in lateral flow,kg N ha-1 yr-1,0.32,-0.01,-3.1,1.00,1.00
+Nitrate in tile flow,kg N ha-1 yr-1,9.46,-0.27,-2.9,0.55,0.89
+Nitrate leaching,kg N ha-1 yr-1,2.60,-0.09,-3.3,0.96,1.00
+Organic nitrogen in sediment,kg N ha-1 yr-1,0.199,+0.004,+2.0,0.22,0.58
+Total nitrogen loss,kg N ha-1 yr-1,14.42,-1.39,-9.6,0.35,0.73
+Denitrification,kg N ha-1 yr-1,4.27,-0.04,-0.9,0.96,1.00
+Nitrogen uptake,kg N ha-1 yr-1,173.3,+1.5,+0.9,0.22,0.58
+Mineralisation of humus nitrogen,kg N ha-1 yr-1,48.5,+0.1,+0.2,0.17,0.58
+Sediment and phosphorus
+Sediment,t ha-1 yr-1,0.0329,+0.0007,+2.2,0.21,0.58
+Soluble phosphorus in surface runoff,kg P ha-1 yr-1,0.1035,-0.0002,-0.1,0.85,1.00
+Phosphorus in sediment,kg P ha-1 yr-1,0.0553,+0.0010,+1.8,0.31,0.73
+Phosphorus in tile flow,kg P ha-1 yr-1,0.1905,0.0000,0.0,0.85,1.00
+Phosphorus leaching,kg P ha-1 yr-1,0.0486,+0.0001,+0.2,0.85,1.00
+Total phosphorus loss,kg P ha-1 yr-1,0.398,+0.001,+0.2,0.55,0.89
+Phosphorus uptake,kg P ha-1 yr-1,29.29,+0.24,+0.8,0.03,0.21
+Crop
+"Crop yield, dry matter",kg ha-1 yr-1,"6,143",+72,+1.2,<0.01,0.06
+Leaf area index,-,1.272,-0.015,-1.2,0.33,0.73
+Water stress,days yr-1,13.3,+0.1,+0.5,0.93,1.00
+Nitrogen stress,days yr-1,23.3,+0.5,+1.9,0.85,1.00
+Temperature stress,days yr-1,73.1,+2.1,+2.8,<0.01,0.14

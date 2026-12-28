@@ -1,0 +1,47 @@
+Condition or action,Limit or item,1A,1B,2A,2B,2D,3A,3C,3D,4A,4C,4D,5A,5B,5D,6A,6B,7A,7B,7D,Meaning
+year_rot,5,=,=,=,=,=,=,=,=,=,=,=,=,=,=,-,-,-,-,-,crop year
+phu_base0,0.085,>,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,window opens: seedbed NP
+phu_base0,0.115,<,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,window closes: seedbed NP
+precip_cur,1,<,-,<,-,-,<,<,-,<,<,-,<,-,-,<,-,<,-,-,dry day (mm)
+soil_water,fc,<,-,<,-,-,<,<,-,<,<,-,<,-,-,<,-,<,-,-,soil below field capacity
+jday,59,>,>,>,>,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,not before: seedbed NP
+phu_base0,0.115,-,>,>,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,window has passed: seedbed NP
+phu_base0,0.14,-,-,<,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,window closes: sow
+soil_temp2,6,-,-,>,>,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,soil warm enough (deg C)
+phu_base0,0.14,-,-,-,>,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,window has passed: sow
+jday,129,-,-,-,-,>,-,-,-,-,-,-,-,-,-,-,-,-,-,-,latest date: sow
+phu_base0,0.235,-,-,-,-,-,>,-,-,-,-,-,-,-,-,-,-,-,-,-,window opens: N2 4-6 leaves
+soil_temp2,2,-,-,-,-,-,>,>,-,>,>,-,-,-,-,-,-,-,-,-,"no snow, no frost (deg C)"
+plant_name_gro,sgbt,-,-,-,-,-,=,=,-,=,=,-,=,-,-,-,-,-,-,-,crop growing
+jday,139,-,-,-,-,-,>,-,-,-,-,-,-,-,-,-,-,-,-,-,not before: N2 4-6 leaves
+jday,143,-,-,-,-,-,-,>,-,-,-,-,-,-,-,-,-,-,-,-,heat units no longer count: N2 4-6 leaves
+jday,154,-,-,-,-,-,-,-,>,-,-,-,-,-,-,-,-,-,-,-,latest date: N2 4-6 leaves
+phu_base0,0.305,-,-,-,-,-,-,-,-,>,-,-,-,-,-,-,-,-,-,-,window opens: N3 canopy close
+jday,155,-,-,-,-,-,-,-,-,>,-,-,-,-,-,-,-,-,-,-,not before: N3 canopy close
+jday,159,-,-,-,-,-,-,-,-,-,>,-,-,-,-,-,-,-,-,-,heat units no longer count: N3 canopy close
+jday,175,-,-,-,-,-,-,-,-,-,-,>,-,-,-,-,-,-,-,-,latest date: N3 canopy close
+phu_base0,0.925,-,-,-,-,-,-,-,-,-,-,-,>,-,-,-,-,-,-,-,window opens: harvest
+phu_base0,0.955,-,-,-,-,-,-,-,-,-,-,-,<,-,-,-,-,-,-,-,window closes: harvest
+jday,250,-,-,-,-,-,-,-,-,-,-,-,>,>,-,-,-,-,-,-,not before: harvest
+phu_base0,0.955,-,-,-,-,-,-,-,-,-,-,-,-,>,-,-,-,-,-,-,window has passed: harvest
+jday,318,-,-,-,-,-,-,-,-,-,-,-,-,-,>,-,-,-,-,-,latest date: harvest
+year_rot,4,-,-,-,-,-,-,-,-,-,-,-,-,-,-,=,=,=,=,=,autumn before the crop year
+phu_base0,0.656,-,-,-,-,-,-,-,-,-,-,-,-,-,-,>,-,-,-,-,window opens: stubble tillage
+phu_base0,0.715,-,-,-,-,-,-,-,-,-,-,-,-,-,-,<,-,-,-,-,window closes: stubble tillage
+days_harv,0,-,-,-,-,-,-,-,-,-,-,-,-,-,-,>,>,>,>,>,crop of this year harvested
+days_harv,180,-,-,-,-,-,-,-,-,-,-,-,-,-,-,<,<,<,<,<,crop of this year harvested
+phu_base0,0.715,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,>,-,-,-,window has passed: stubble tillage
+phu_base0,0.935,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,>,-,-,window opens: manure+plough
+phu_base0,1,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,<,-,-,window closes: manure+plough
+jday,273,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,>,>,-,not before: manure+plough
+phu_base0,1,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,>,-,window has passed: manure+plough
+jday,333,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,>,latest date: manure+plough
+fertilize,"elem_n, 20",y,y,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,
+fertilize,"elem_p, 25",y,y,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,
+plant,sgbt,n,n,y,y,y,n,n,n,n,n,n,n,n,n,n,n,n,n,n,
+fertilize,"elem_n, 50",n,n,n,n,n,y,y,y,n,n,n,n,n,n,n,n,n,n,n,
+fertilize,"elem_n, 40",n,n,n,n,n,n,n,n,y,y,y,n,n,n,n,n,n,n,n,
+harvest_kill,sgbt,n,n,n,n,n,n,n,n,n,n,n,y,y,y,n,n,n,n,n,
+till,landlevl,n,n,n,n,n,n,n,n,n,n,n,n,n,n,y,y,n,n,n,
+fertilize,"swine_fr, 30000",n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,y,y,y,
+till,fallplow,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,y,y,y,

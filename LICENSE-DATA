@@ -1,0 +1,11 @@
+The data, results and figures in this repository (all folders except code/) are licensed under the
+Creative Commons Attribution 4.0 International licence (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+Exceptions
+- model/SWATp_jan_sept.exe: SWAT+, GNU Lesser General Public License 2.1,
+  source code at https://github.com/swat-model/swatplus
+- climate/: adapted from Honzak, L. (2022), Bias-corrected EURO-CORDEX RCM simulations for the OPTAIN
+  case studies, Zenodo, https://doi.org/10.5281/zenodo.6202062, CC BY 4.0. Changes: one catchment,
+  three periods, format of SWAT+, wind speed multiplied by 0.748.
+- map/poland_natural_earth_110m.geojson: Natural Earth, public domain

@@ -1,0 +1,13 @@
+,"Winter wheat, sowing","Winter wheat, harvest","Load, difference in 1994-2020, %","Load in 2072-2098, t N yr-1","Load, difference in 2072-2098, %",Models with a higher load,"Yield, difference, %"
+"Fixed dates, moved"
+Harvests moved,17 Oct,6 Jul,-,307,+13.6 (+11.6 to +16.3),6,-0.9
+Autumn sowing and work before it moved,2 Nov,1 Aug,-,306,+12.9 (+10.0 to +15.2),6,-1.0
+All operations moved,2 Nov,6 Jul,-,335,+23.9 (+18.8 to +30.2),6,-1.0
+Decision tables
+Main rules,2 Nov,7 Jul,-7.3,323,+19.4 (+13.8 to +23.7),6,+2.3
+"Main rules, CO2 constant at 400 ppm",1 Nov,7 Jul,-,290,+18.4 (+13.4 to +21.2),6,+4.0
+Autumn work at a soil 2 degC warmer,20 Oct,7 Jul,-10.2,302,+11.5 (+5.6 to +15.0),6,+2.8
+Autumn work at a soil 2 degC colder,10 Nov,7 Jul,-3.0,332,+22.8 (+17.4 to +26.7),6,+2.0
+"Later cultivars, half",2 Nov,20 Jul,-7.3,294,+15.1 (+8.4 to +18.8),6,+1.0
+"Later cultivars, full",3 Nov,2 Aug,-7.3,273,+9.1 (-0.4 to +14.7),5,+1.4
+"Later cultivars, full, and soil 2 degC warmer",22 Oct,2 Aug,-10.2,258,+3.1 (-5.8 to +9.4),4,+1.7

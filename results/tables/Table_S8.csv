@@ -1,0 +1,71 @@
+Crop,Operation,"Median, fixed","Earliest, fixed","Latest, fixed","Median, tables","Earliest, tables","Latest, tables","On the latest date, %"
+Winter wheat,65 kg N,23 Mar,23 Mar,23 Mar,22 Mar,14 Mar,14 Apr,2.9
+,45 kg N,20 May,19 May,21 May,19 May,10 May,1 Jun,0.8
+,Harvest,2 Aug,1 Aug,2 Aug,1 Aug,22 Jul,14 Aug,0.0
+,Ploughing + 25 kg N + 25 kg P + sowing,14 Oct,13 Oct,16 Oct,13 Oct,25 Sep,31 Oct,5.0
+Maize,Manure + chisel ploughing,2 Apr,1 Apr,2 Apr,29 Mar,4 Mar,25 Apr,-
+,46 kg N + 21 kg P + sowing,24 Apr,23 Apr,24 Apr,23 Apr,7 Apr,8 May,0.0
+,Harvest,18 Oct,17 Oct,24 Oct,12 Oct,19 Sep,30 Nov,10.4
+Spring barley,15 kg N + 17 kg P,31 Mar,30 Mar,31 Mar,27 Mar,4 Mar,23 Apr,-
+,Sowing,9 Apr,9 Apr,10 Apr,7 Apr,13 Mar,29 Apr,0.6
+,60 kg N,15 May,14 May,15 May,14 May,9 May,29 May,4.1
+,20 kg N,27 May,27 May,27 May,27 May,24 May,2 Jun,1.1
+,Harvest,23 Jul,22 Jul,24 Jul,22 Jul,12 Jul,1 Aug,0.0
+,Ploughing,22 Oct,21 Oct,23 Oct,21 Oct,14 Oct,8 Nov,6.3
+Sugar beet,20 kg N + 25 kg P,12 Apr,12 Apr,13 Apr,8 Apr,13 Mar,29 Apr,-
+,Sowing,21 Apr,20 Apr,21 Apr,21 Apr,5 Apr,7 May,0.4
+,50 kg N,23 May,22 May,23 May,22 May,19 May,4 Jun,3.6
+,40 kg N,7 Jun,7 Jun,8 Jun,6 Jun,4 Jun,10 Jun,0.5
+,Harvest,12 Oct,11 Oct,12 Oct,8 Oct,15 Sep,15 Nov,3.2
+,Shallow tillage,14 Aug,13 Aug,14 Sep,14 Aug,30 Jul,21 Aug,-
+,Manure + ploughing,11 Oct,9 Oct,13 Oct,7 Oct,30 Sep,30 Nov,6.6
+Triticale,55 kg N,23 Mar,22 Mar,23 Mar,28 Mar,14 Mar,16 Apr,8.2
+,35 kg N,20 May,18 May,22 May,21 May,10 May,5 Jun,2.1
+,Harvest,2 Aug,1 Aug,2 Aug,2 Aug,23 Jul,14 Aug,0.0
+,Ploughing + 25 kg N + 25 kg P + sowing,2 Oct,2 Oct,5 Oct,3 Oct,24 Sep,15 Oct,3.3
+Alfalfa,35 kg N,8 Apr,8 Apr,8 Apr,8 Apr,31 Mar,16 Apr,7.0
+,Cut,15 Jul,15 Jul,15 Jul,14 Jul,3 Jul,28 Jul,-
+,Cut,17 Aug,17 Aug,17 Aug,15 Aug,4 Aug,26 Aug,-
+,Cut,28 Sep,28 Sep,28 Sep,26 Sep,6 Sep,23 Oct,-
+Winter rapeseed,85 kg N,8 Mar,7 Mar,10 Mar,14 Mar,29 Feb,14 Apr,2.6
+,45 kg N,8 Apr,7 Apr,9 Apr,8 Apr,31 Mar,14 Apr,0.5
+,Harvest,15 Jul,15 Jul,18 Jul,15 Jul,3 Jul,28 Jul,0.0
+,Ploughing + 30 kg N + 40 kg P + sowing,18 Aug,17 Aug,19 Aug,20 Aug,14 Aug,5 Sep,1.7
+Savory,10 kg N + 12 kg P,12 Apr,12 Apr,12 Apr,9 Apr,13 Mar,29 Apr,-
+,Sowing,23 Apr,22 Apr,23 Apr,23 Apr,7 Apr,8 May,0.1
+,55 kg N,23 May,23 May,23 May,21 May,19 May,27 May,0.8
+,Cut,28 Jul,27 Jul,28 Jul,25 Jul,17 Jul,9 Aug,-
+,Last cut,3 Aug,2 Aug,3 Aug,1 Aug,24 Jul,14 Aug,0.0
+,Shallow tillage,18 Aug,18 Aug,19 Aug,18 Aug,5 Aug,27 Aug,-
+,Ploughing,28 Oct,27 Oct,28 Oct,27 Oct,23 Oct,10 Nov,2.2
+Grass (fescue),35 kg N,26 Mar,26 Mar,26 Mar,26 Mar,19 Mar,14 Apr,3.9
+,Cut,2 Jun,2 Jun,2 Jun,2 Jun,23 May,19 Jun,-
+,30 kg N,22 Jun,22 Jun,22 Jun,21 Jun,15 Jun,30 Jun,0.9
+,Cut,8 Jul,8 Jul,8 Jul,8 Jul,27 Jun,19 Jul,-
+,Cut,27 Aug,27 Aug,27 Aug,26 Aug,12 Aug,7 Sep,-
+,Cut,9 Oct,9 Oct,9 Oct,4 Oct,14 Sep,31 Oct,12.2
+Onion,54 kg P,25 Mar,23 Mar,28 Mar,25 Mar,28 Feb,22 Apr,-
+,Sowing,10 Apr,9 Apr,12 Apr,10 Apr,14 Mar,29 Apr,0.3
+,80 kg N,20 May,19 May,21 May,21 May,14 May,26 May,0.9
+,Harvest,21 Aug,19 Aug,24 Aug,19 Aug,6 Aug,1 Sep,0.0
+,Shallow tillage,23 Aug,18 Aug,8 Oct,21 Aug,3 Aug,12 Oct,-
+,20 kg N + 25 kg P,8 Oct,3 Oct,4 Nov,12 Oct,25 Sep,4 Nov,2.7
+,Ploughing,11 Oct,8 Oct,8 Nov,13 Oct,29 Sep,4 Nov,3.7
+Orchard,Harvest,5 Oct,5 Oct,5 Oct,3 Oct,12 Sep,31 Oct,8.5
+Leaf parsley,35 kg N,27 Mar,27 Mar,30 Mar,30 Mar,29 Feb,4 Apr,-
+,Sowing,3 Apr,2 Apr,4 Apr,7 Apr,7 Mar,11 Apr,0.0
+,Cut,16 Jun,15 Jun,17 Jun,15 Jun,7 Jun,25 Jun,0.0
+,35 kg N,19 Jun,18 Jun,19 Jun,18 Jun,17 Jun,26 Jun,0.0
+,Cut,18 Jul,16 Jul,18 Jul,15 Jul,3 Jul,20 Jul,0.0
+,35 kg N,19 Jul,19 Jul,19 Jul,20 Jul,17 Jul,20 Jul,1.5
+,Cut,17 Aug,15 Aug,18 Aug,14 Aug,5 Aug,20 Aug,0.0
+,35 kg N,18 Aug,18 Aug,19 Aug,18 Aug,17 Aug,21 Aug,0.5
+,Last cut,16 Sep,16 Sep,19 Sep,15 Sep,30 Aug,26 Sep,0.2
+,Shallow tillage,18 Aug,15 Aug,3 Oct,15 Aug,30 Jul,13 Nov,-
+,Ploughing,27 Oct,24 Oct,5 Dec,20 Oct,20 Oct,13 Nov,3.5
+Carrot,Shallow tillage + 55 kg N + 21 kg P,8 Apr,8 Apr,8 Apr,12 Apr,7 Apr,12 Apr,-
+,Sowing,12 Apr,12 Apr,12 Apr,17 Apr,11 Apr,18 Apr,0.0
+,55 kg N,25 May,25 May,25 May,23 May,19 May,29 May,1.1
+,Harvest,18 Oct,18 Oct,18 Oct,22 Oct,7 Oct,23 Oct,0.0
+,Shallow tillage,16 Sep,16 Sep,16 Sep,29 Sep,29 Sep,6 Oct,-
+,Ploughing,29 Oct,29 Oct,29 Oct,5 Nov,24 Oct,6 Nov,3.7

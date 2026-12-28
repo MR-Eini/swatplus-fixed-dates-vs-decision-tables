@@ -1,0 +1,71 @@
+Crop,Operation,phu_base0,Period,Other conditions,Latest date
+Winter wheat,65 kg N,>0.050,15 Mar-30 Mar,soil warmer than 2 degC,30 Apr
+,45 kg N,>0.220,10 May-31 May,soil warmer than 2 degC,15 Jun
+,Harvest,0.605-0.645,-,-,31 Aug
+,Ploughing + 25 kg N + 25 kg P + sowing,>0.820,from 25 Sep,soil cooler than 10 degC,15 Nov
+Maize,Manure + chisel ploughing,0.070-0.095,from 1 Mar,-,-
+,46 kg N + 21 kg P + sowing,0.120-0.145,from 21 Mar,soil warmer than 8 degC,15 May
+,Harvest,0.945-1.000,-,phu_plant > 1,30 Nov
+Spring barley,15 kg N + 17 kg P,0.065-0.085,from 1 Mar,-,-
+,Sowing,0.085-0.105,from 1 Mar,-,5 May
+,60 kg N,>0.200,10 May-20 May,soil warmer than 2 degC,4 Jun
+,20 kg N,>0.255,25 May-30 May,soil warmer than 2 degC,19 Jun
+,Harvest,0.550-0.585,-,-,31 Aug
+,Ploughing,>0.850,from 15 Oct,soil cooler than 8.5 degC,30 Nov
+Sugar beet,20 kg N + 25 kg P,0.085-0.115,from 1 Mar,-,-
+,Sowing,0.115-0.140,from 1 Mar,soil warmer than 6 degC,10 May
+,50 kg N,>0.235,20 May-25 May,soil warmer than 2 degC,4 Jun
+,40 kg N,>0.305,5 Jun-10 Jun,soil warmer than 2 degC,25 Jun
+,Harvest,0.925-0.955,from 8 Sep,-,15 Nov
+,Shallow tillage,0.656-0.715,-,-,-
+,Manure + ploughing,0.935-1.000,from 1 Oct,-,30 Nov
+Triticale,55 kg N,>0.050,15 Mar-30 Mar,soil warmer than 2 degC,30 Apr
+,35 kg N,>0.220,10 May-31 May,soil warmer than 2 degC,15 Jun
+,Harvest,0.610-0.645,-,-,31 Aug
+,Ploughing + 25 kg N + 25 kg P + sowing,>0.820,from 25 Sep,soil cooler than 12 degC,7 Nov
+Alfalfa,35 kg N,>0.085,1 Apr-15 Apr,soil warmer than 2 degC,5 May
+,Cut,0.510-0.540,-,-,-
+,Cut,0.690-0.725,-,-,-
+,Cut,0.885-0.925,-,-,-
+Winter rapeseed,85 kg N,>0.030,1 Mar-15 Mar,soil warmer than 2 degC,25 Apr
+,45 kg N,>0.085,1 Apr-15 Apr,soil warmer than 2 degC,10 May
+,Harvest,0.510-0.540,-,phu_plant > 0.85,10 Aug
+,Ploughing + 30 kg N + 40 kg P + sowing,>0.690,from 15 Aug,soil cooler than 18.5 degC,20 Sep
+Savory,10 kg N + 12 kg P,0.085-0.115,from 1 Mar,-,-
+,Sowing,0.120-0.145,from 1 Mar,soil warmer than 6 degC,10 May
+,55 kg N,>0.235,20 May-25 May,soil warmer than 2 degC,9 Jun
+,Cut,0.570-0.610,-,-,-
+,Last cut,0.615-0.645,-,-,31 Aug
+,Shallow tillage,0.695-0.760,-,-,-
+,Ploughing,>0.850,from 24 Oct,soil cooler than 8 degC,30 Nov
+Grass (fescue),35 kg N,>0.060,20 Mar-31 Mar,soil warmer than 2 degC,30 Apr
+,Cut,0.285-0.315,-,-,-
+,30 kg N,>0.375,15 Jun-30 Jun,soil warmer than 2 degC,15 Jul
+,Cut,0.470-0.505,-,-,-
+,Cut,0.745-0.785,-,-,-
+,Cut,0.920-0.965,-,-,31 Oct
+Onion,54 kg P,0.060-0.080,-,-,-
+,Sowing,0.085-0.115,from 1 Mar,-,5 May
+,80 kg N,>0.225,15 May-25 May,soil warmer than 2 degC,9 Jun
+,Harvest,0.705-0.750,-,-,30 Sep
+,Shallow tillage,0.684-0.745,-,-,-
+,20 kg N + 25 kg P,>0.820,from 25 Sep,soil cooler than 12 degC,23 Nov
+,Ploughing,>0.820,from 29 Sep,soil cooler than 11 degC,30 Nov
+Orchard,Harvest,0.915-0.955,from 7 Sep,-,31 Oct
+Leaf parsley,35 kg N,0.058-0.075,from 1 Mar,-,-
+,Sowing,0.073-0.095,from 1 Mar,-,25 Apr
+,Cut,0.355-0.390,-,-,30 Jun
+,35 kg N,-,18 Jun-20 Jun,soil warmer than 2 degC,4 Jul
+,Cut,0.510-0.545,-,-,30 Jul
+,35 kg N,-,18 Jul-20 Jul,soil warmer than 2 degC,3 Aug
+,Cut,0.685-0.720,-,-,30 Aug
+,35 kg N,-,18 Aug-20 Aug,soil warmer than 2 degC,3 Sep
+,Last cut,0.845-0.885,-,-,1 Oct
+,Shallow tillage,0.660-0.720,-,-,-
+,Ploughing,>0.850,from 20 Oct,soil cooler than 8.5 degC,30 Nov
+Carrot,Shallow tillage + 55 kg N + 21 kg P,0.083-0.105,from 1 Mar,-,-
+,Sowing,0.091-0.115,from 1 Mar,-,5 May
+,55 kg N,>0.225,20 May-30 May,soil warmer than 2 degC,14 Jun
+,Harvest,0.935-0.970,from 16 Sep,-,15 Nov
+,Shallow tillage,0.695-0.760,-,-,-
+,Ploughing,>0.850,from 24 Oct,soil cooler than 8 degC,30 Nov

@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Please cite the paper and this repository."
+title: "Today's farming calendar, tomorrow's climate: Rethinking nitrate load projections in agricultural catchments - data, model and code"
+type: dataset
+authors:
+  - family-names: Eini
+    given-names: Mohammad Reza
+    affiliation: "Department of Hydrology, Meteorology, and Water Management, Warsaw University of Life Sciences - SGGW, Warsaw, Poland"
+  - family-names: Piniewski
+    given-names: Mikołaj
+    affiliation: "Department of Hydrology, Meteorology, and Water Management, Warsaw University of Life Sciences - SGGW, Warsaw, Poland"
+version: "1.0.0"
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - SWAT+
+  - decision tables
+  - field operations
+  - crop rotation
+  - nitrate
+  - climate change
+  - Poland

@@ -1,0 +1,17 @@
+,Unit,Fixed dates,Change,"Change, %",95 % CI,p
+Water balance of the crop fields
+Evapotranspiration,mm yr-1,461.2,-0.2,0.0,-1.0 to +0.7,0.93
+Transpiration,mm yr-1,262.0,-0.8,-0.3,-3.0 to +1.4,0.38
+Soil evaporation,mm yr-1,182.6,+0.9,+0.5,-0.9 to +2.7,0.22
+Surface runoff leaving the field,mm yr-1,49.1,+0.1,+0.2,0.0 to +0.1,0.03
+Tile flow,mm yr-1,31.7,0.0,0.0,-0.2 to +0.2,0.68
+Percolation,mm yr-1,8.78,0.00,0.0,-0.06 to +0.06,0.75
+Soil water in the profile,mm,109.1,+0.4,+0.4,-0.1 to +0.9,0.08
+Stream flow at the outlet
+Mean flow,L s-1,204.1,0.0,0.0,-1.1 to +1.1,0.85
+Base flow,L s-1,76.9,+0.3,+0.4,0.0 to +0.7,0.13
+Summer flow,L s-1,110.7,+0.8,+0.7,-0.6 to +2.2,0.49
+"Low flow, Q95",L s-1,11.9,+0.3,+2.1,0.0 to +0.6,0.06
+Lowest 30-day flow,L s-1,12.9,+0.2,+1.7,-0.1 to +0.6,0.19
+"High flow, Q5",L s-1,907.7,-2.1,-0.2,-8.2 to +4.0,0.61
+Highest daily flow,L s-1,"1,492.5",-3.7,-0.2,-13.0 to +5.7,0.55

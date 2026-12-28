@@ -1,0 +1,9 @@
+crop_before,x,y,n,slope,low,high,correlation
+other crops,harvest,sowing,224016,0.0318719,-0.0171787,0.0845022,0.0135838
+other crops,sowing,next_yield,224016,2.55602,-1.64671,7.14801,0.0919875
+other crops,sowing,next_surqno3,224016,0.000183717,-0.00255266,0.00311882,0.000959262
+other crops,sowing,next_nloss,224016,0.137057,0.0904255,0.196611,0.292762
+"maize, sugar beet, carrot",harvest,sowing,92316,0.582084,0.53315,0.630964,0.648308
+"maize, sugar beet, carrot",sowing,next_yield,92316,1.49464,-0.697954,3.59756,0.0611569
+"maize, sugar beet, carrot",sowing,next_surqno3,92316,0.00108447,-0.00295374,0.00460343,0.00706177
+"maize, sugar beet, carrot",sowing,next_nloss,92316,0.0185205,0.00649462,0.0305787,0.0540833

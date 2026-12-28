@@ -1,0 +1,32 @@
+Condition or action,Limit or item,1A,1C,1D,2A,2C,2D,3A,3B,3D,4A,4D,Meaning
+year_rot,5,=,=,=,=,=,=,=,=,=,-,-,crop year
+phu_base0,0.05,>,-,-,-,-,-,-,-,-,-,-,window opens: N1 regrowth
+soil_temp2,2,>,>,-,>,>,-,-,-,-,-,-,"no snow, no frost (deg C)"
+precip_cur,1,<,<,-,<,<,-,<,-,-,<,-,dry day (mm)
+soil_water,fc,<,<,-,<,<,-,<,-,-,<,-,soil below field capacity
+plant_name_gro,wwht,=,=,-,=,=,-,=,-,-,-,-,crop growing
+jday,73,>,-,-,-,-,-,-,-,-,-,-,not before: N1 regrowth
+jday,87,-,>,-,-,-,-,-,-,-,-,-,heat units no longer count: N1 regrowth
+jday,119,-,-,>,-,-,-,-,-,-,-,-,latest date: N1 regrowth
+phu_base0,0.22,-,-,-,>,-,-,-,-,-,-,-,window opens: N2 stem elong.
+jday,129,-,-,-,>,-,-,-,-,-,-,-,not before: N2 stem elong.
+jday,149,-,-,-,-,>,-,-,-,-,-,-,heat units no longer count: N2 stem elong.
+jday,165,-,-,-,-,-,>,-,-,-,-,-,latest date: N2 stem elong.
+phu_base0,0.605,-,-,-,-,-,-,>,-,-,-,-,window opens: harvest
+phu_base0,0.645,-,-,-,-,-,-,<,-,-,-,-,window closes: harvest
+phu_base0,0.645,-,-,-,-,-,-,-,>,-,-,-,window has passed: harvest
+jday,242,-,-,-,-,-,-,-,-,>,-,-,latest date: harvest
+year_rot,4,-,-,-,-,-,-,-,-,-,=,=,autumn before the crop year
+phu_base0,0.82,-,-,-,-,-,-,-,-,-,>,-,window opens: plough+NP+sow
+jday,267,-,-,-,-,-,-,-,-,-,>,-,not before: plough+NP+sow
+soil_temp2,10,-,-,-,-,-,-,-,-,-,<,-,soil has cooled (deg C)
+days_harv,0,-,-,-,-,-,-,-,-,-,>,>,crop of this year harvested
+days_harv,180,-,-,-,-,-,-,-,-,-,<,<,crop of this year harvested
+jday,318,-,-,-,-,-,-,-,-,-,-,>,latest date: plough+NP+sow
+fertilize,"elem_n, 65",y,y,y,n,n,n,n,n,n,n,n,
+fertilize,"elem_n, 45",n,n,n,y,y,y,n,n,n,n,n,
+harvest_kill,wwht,n,n,n,n,n,n,y,y,y,n,n,
+till,fallplow,n,n,n,n,n,n,n,n,n,y,y,
+fertilize,"elem_n, 25",n,n,n,n,n,n,n,n,n,y,y,
+fertilize,"elem_p, 25",n,n,n,n,n,n,n,n,n,y,y,
+plant,wwht,n,n,n,n,n,n,n,n,n,y,y,
