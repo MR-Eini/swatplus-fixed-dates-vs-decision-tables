@@ -10,6 +10,8 @@ authors:
     given-names: Mikołaj
     affiliation: "Department of Hydrology, Meteorology, and Water Management, Warsaw University of Life Sciences - SGGW, Warsaw, Poland"
 version: "1.0.0"
+date-released: 2026-12-28
+doi: 10.5281/zenodo.25724288
 license:
   - MIT
   - CC-BY-4.0

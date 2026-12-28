@@ -132,3 +132,7 @@ The SWAT+ program and the climate series keep the licences named above.
 ## Citation
 
 Please cite the paper and this repository; see `CITATION.cff`.
+
+Eini, M. R., Piniewski, M. (2026): Today's farming calendar, tomorrow's climate: Rethinking nitrate
+load projections in agricultural catchments - data, model and code. Version 1.0.0. Zenodo,
+https://doi.org/10.5281/zenodo.25724288.
